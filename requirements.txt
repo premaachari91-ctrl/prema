@@ -1,0 +1,9 @@
+numpy
+pandas
+Matplotlib
+Seaborn
+Scikit-learn
+TensorFlow
+PyTorch
+SciPy
+XGBoost
